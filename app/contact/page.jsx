@@ -23,7 +23,7 @@ export default function ContactPage() {
         <div className="max-w-6xl mx-auto px-6 md:px-10 pb-28 grid md:grid-cols-12 gap-16">
           {/* Form — replace FORMSPREE_ID with real endpoint */}
           <form
-            action="https://formspree.io/f/FORMSPREE_ID"
+            action="https://formspree.io/f/mbdepoyw"
             method="POST"
             className="md:col-span-7 space-y-6"
           >
