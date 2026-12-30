@@ -1,0 +1,1 @@
+try{var L=localStorage.getItem("lang"),n=(navigator.language||"").toLowerCase();if(!location.hash&&!/bot|crawl|spider/i.test(navigator.userAgent)){var t=L||(n.indexOf("zh")==0?"zh":n.indexOf("it")==0?"it":"en");if(t=="zh"||t=="it")location.replace("/"+t+"/")}}catch(e){}
